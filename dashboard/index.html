@@ -599,6 +599,35 @@
           },
         ]
       },
+      {
+        id: 'mod9',
+        num: 9,
+        title: 'The "Streaming / LLM UI" Master',
+        emoji: '📡',
+        exercises: ['11-streaming-chat'],
+        concepts: [
+          {
+            id: 'mod9-async-generators',
+            name: 'Async Generators & for await...of',
+            notesSlug: 'module-9/async-generators',
+            desc: 'async function* yields values over time and lets the consumer await between them — the natural shape for a stream (LLM tokens, SSE, file chunks). Consume with for await...of.',
+            links: [
+              { type: 'read', label: 'MDN — for await...of', url: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for-await...of' },
+              { type: 'read', label: 'MDN — AsyncGenerator', url: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/AsyncGenerator' },
+            ]
+          },
+          {
+            id: 'mod9-streaming-state',
+            name: 'Streaming into React State',
+            notesSlug: 'module-9/streaming-to-react-state',
+            desc: 'Drive a stream into state with functional updates (setText(prev => prev + chunk)) and a generation ref so cancel/restart/unmount never write stale data — the same hazard as autocomplete race conditions.',
+            links: [
+              { type: 'read', label: 'React docs — Updating state based on previous', url: 'https://react.dev/reference/react/useState#updating-state-based-on-the-previous-state' },
+              { type: 'read', label: 'MDN — ReadableStream (async iterable)', url: 'https://developer.mozilla.org/en-US/docs/Web/API/ReadableStream' },
+            ]
+          },
+        ]
+      },
     ];
 
     // ═══════════════════════════
