@@ -97,6 +97,19 @@ const sidebars = {
         "module-8/functional-state-updates",
       ],
     },
+    {
+      type: "category",
+      label: "📡 Module 9: Streaming / LLM UI",
+      items: [
+        "module-9/async-generators",
+        "module-9/streaming-to-react-state",
+      ],
+    },
+    {
+      type: "category",
+      label: "🧩 Code-Reading Drills",
+      items: ["drills/code-reading"],
+    },
   ],
 };
 
